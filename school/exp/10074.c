@@ -43,7 +43,7 @@ void output_avg_above_90(student *arr, int n) {
         int sum = 0;
         for (int j = 0; j < 5; j++) {
             sum += arr[i].scores[j];
-            if (sum > scoreline) {
+            if (sum >= scoreline) {
                 printf("%s ", arr[i].no);
                 output_no = 0;
                 break;
